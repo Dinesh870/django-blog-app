@@ -1,0 +1,45 @@
+{% extends 'blog/base.html' %}
+{% block title %}Contact | My Blog{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+
+                <h2 class="fw-bold mb-3 text-center">Contact Us</h2>
+                <p class="text-muted text-center mb-4">
+                    We'd love to hear from you. Reach out using the details below.
+                </p>
+
+                <ul class="list-group list-group-flush mb-3">
+                    <li class="list-group-item">
+                        📧 <strong>Email:</strong> support@myblog.com
+                    </li>
+                    <li class="list-group-item">
+                        📞 <strong>Phone:</strong> +1 (555) 234-7890
+                    </li>
+                    <li class="list-group-item">
+                        📍 <strong>Address:</strong> 123 Blog Street, New York, NY 10001
+                    </li>
+                    <li class="list-group-item">
+                        🕒 <strong>Working Hours:</strong> Mon – Fri, 9:00 AM – 6:00 PM
+                    </li>
+                </ul>
+
+                <div class="text-center">
+                    <a href="{% url 'home' %}" class="btn btn-outline-secondary">
+                        ← Back to Home
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
+

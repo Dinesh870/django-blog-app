@@ -1,0 +1,79 @@
+{% extends 'blog/base.html' %}
+{% block title %}About | My Blog{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-md-10 col-lg-8">
+
+        <div class="card shadow-sm mb-4">
+            <div class="card-body text-center">
+
+                <h2 class="fw-bold mb-3">About My Blog</h2>
+                <p class="text-muted mb-4">
+                    A modern, clean, and user-friendly blog application built with Django.
+                </p>
+
+                <p class="fs-5">
+                    My Blog is a full-stack web application designed for writing, reading,
+                    and managing blog posts with ease. It focuses on simplicity, speed,
+                    and a clean user experience.
+                </p>
+
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold">🚀 Fast & Simple</h5>
+                        <p class="text-muted">
+                            Built with Django’s powerful backend to deliver fast and reliable performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold">🎨 Modern UI</h5>
+                        <p class="text-muted">
+                            Clean, responsive design using Bootstrap for a smooth experience on any device.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="fw-bold">🔐 Secure</h5>
+                        <p class="text-muted">
+                            User authentication and permissions ensure your content stays safe.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm mt-4">
+            <div class="card-body">
+
+                <h4 class="fw-bold mb-3">Tech Stack</h4>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">🐍 Django (Backend)</li>
+                    <li class="list-group-item">🗄 SQLite Database</li>
+                    <li class="list-group-item">🎨 Bootstrap 5</li>
+                    <li class="list-group-item">📄 Django Templates</li>
+                </ul>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
+
